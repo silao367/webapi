@@ -1,0 +1,12 @@
+MANUAL :)
+
+1 - Para usar o banco na memória, você precisará instalar este pacote no terminal:
+
+dotnet add package Microsoft.EntityFrameworkCore.InMemory
+
+
+2 - Confiar no Certificado do .NET (Recomendado)
+Se você quer que o HTTPS funcione corretamente no seu computador, você precisa "confiar" no certificado de desenvolvimento que o .NET instala. Rode este comando no seu terminal:
+
+Bash
+dotnet dev-certs https --trust
